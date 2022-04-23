@@ -19,5 +19,8 @@ This guide is based on the GL.iNet GL-AR750 router. Other routers should also ha
 8. Go to `MORE SETTINGS -> LAN IP -> Static Address Binding`, add two entries using the above \<MAC addr\>:\<IP addr\> pairs.
 <img width="1287" alt="image" src="https://user-images.githubusercontent.com/42990738/164943255-8e0fc2f0-e47b-4583-8882-0ad844b06bee.png">
 
-9. Congratulations! You can now use these two IP addresses to access the Atlas board and the Pi.
+9. Congratulations! You can now use these two IP addresses to access the Atlas board and the Pi. 
+On the CLI, it will be `ssh pi@192.168.8.117` and ` ssh HwHiAiUser@192.168.8.117` in our example.
+
+10. Connect router's WAN port to your home router or another Windows PC to provide Internet access to this router.
  
